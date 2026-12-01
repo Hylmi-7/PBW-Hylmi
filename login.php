@@ -186,6 +186,78 @@
         // Jika lolos semua validasi, form akan submit (kirim data dari form ke server)
   });
 </script>
+<script type="text/javascript">
+      const darkBtn = document.getElementById("darkBtn");
+      const lightBtn = document.getElementById("lightBtn");
+
+      // Tombol DARK MODE (background gelap, teks terang)
+      darkBtn.addEventListener("click", function () {
+        document.documentElement.setAttribute("data-bs-theme", "dark");
+        document.body.classList.add("bg-dark", "text-white");
+
+        // Ubah Navbar
+        const navbar = document.querySelector("nav");
+        navbar.classList.remove("bg-secondary-subtle");
+        navbar.classList.add("bg-dark", "navbar-dark");
+
+        // Ubah semua Section yang memakai bg-secondary-subtle
+        document
+          .querySelectorAll("section.bg-secondary-subtle")
+          .forEach((sec) => {
+            sec.classList.remove("bg-secondary-subtle");
+            sec.classList.add("bg-black", "text-white", "dark-section");
+          });
+
+        // Ubah Card & kotak putih di Profile
+        document.querySelectorAll(".card").forEach((card) => {
+          card.classList.add("bg-dark", "text-white");
+        });
+        const profileBox = document.querySelector("#Profile .bg-white");
+        if (profileBox) {
+          profileBox.classList.remove("bg-white");
+          profileBox.classList.add("bg-dark", "text-white");
+        }
+
+        // Ubah teks & ikon yang memakai text-dark menjadi text-white
+        document.querySelectorAll(".text-dark").forEach((el) => {
+          el.classList.remove("text-dark");
+          el.classList.add("text-white", "dark-text-swap");
+        });
+      });
+
+      // Tombol LIGHT MODE (background terang, teks gelap - default)
+      lightBtn.addEventListener("click", function () {
+        document.documentElement.setAttribute("data-bs-theme", "light");
+        document.body.classList.remove("bg-dark", "text-white");
+
+        // Kembalikan Navbar
+        const navbar = document.querySelector("nav");
+        navbar.classList.remove("bg-dark", "navbar-dark");
+        navbar.classList.add("bg-secondary-subtle");
+
+        // Kembalikan semua Section ke bg-secondary-subtle
+        document.querySelectorAll(".dark-section").forEach((sec) => {
+          sec.classList.remove("bg-black", "text-white", "dark-section");
+          sec.classList.add("bg-secondary-subtle");
+        });
+
+        // Kembalikan Card & kotak Profile ke putih
+        document.querySelectorAll(".card").forEach((card) => {
+          card.classList.remove("bg-dark", "text-white");
+        });
+        const profileBox = document.querySelector("#Profile .bg-dark");
+        if (profileBox) {
+          profileBox.classList.remove("bg-dark", "text-white");
+          profileBox.classList.add("bg-white");
+        }
+
+        // Kembalikan teks & ikon ke text-dark
+        document.querySelectorAll(".dark-text-swap").forEach((el) => {
+          el.classList.remove("text-white", "dark-text-swap");
+          el.classList.add("text-dark");
+        });
+      });
+    </script>
 
     <script
       src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
