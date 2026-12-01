@@ -89,10 +89,10 @@
       </div>
     </nav>
 
-   <div class="container mt-5 pt-5 bg-secondary-subtle" id="loginForm">
+   <div class="container mt-5 pt-5">
      <div class="row">
        <div class="col-12 col-sm-8 col-md-6 m-auto">
-         <div class="card border-0 shadow rounded-5">
+         <div class="card border-0 bg-secondary-subtle shadow rounded-5">
            <div class="card-body">
              <div class="text-center mb-3">
                <i class="bi bi-person-circle h1 display-4"></i>
