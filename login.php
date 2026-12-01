@@ -17,7 +17,7 @@
       crossorigin="anonymous"
     />
   </head>
-  <body class="bg-secondary"> 
+  <body> 
   <nav class="navbar navbar-expand-lg bg-secondary-subtle sticky-top">
       <div class="container">
         <a class="navbar-brand fw-bold">ARCANON COLLECTION</a>
