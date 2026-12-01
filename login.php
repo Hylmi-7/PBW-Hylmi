@@ -89,7 +89,7 @@
       </div>
     </nav>
 
-   <div class="container mt-5 pt-5">
+   <div class="container mt-5 pt-5 bg-secondary-subtle" id="loginForm">
      <div class="row">
        <div class="col-12 col-sm-8 col-md-6 m-auto">
          <div class="card border-0 shadow rounded-5">
@@ -99,7 +99,7 @@
                <p>ARCANON COLLECTION</p>
                <hr />
              </div>
-             <form action="" method="post" id="login">
+             <form action="" method="post" id="loginForm">
                <input
                  type="text"
                  name="user"
