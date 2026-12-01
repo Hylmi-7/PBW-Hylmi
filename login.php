@@ -104,14 +104,14 @@
                  type="text"
                  name="user"
                  id="user"
-                 class="form-control my-4 py-2 rounded-4 bg-secondary-subtle"
+                 class="form-control my-4 py-2 rounded-4 bg-secondary-subtle shadow-sm"
                  placeholder="Username"
                />
                <input
                  type="password"
                  name="pass"
                  id="pass"
-                 class="form-control my-4 py-2 rounded-4 bg-secondary-subtle"
+                 class="form-control my-4 py-2 rounded-4 bg-secondary-subtle shadow-sm"
                  placeholder="Password"
                /> 
                <div class="text-center my-3 d-grid">
