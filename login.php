@@ -18,7 +18,77 @@
     />
   </head>
   <body class="bg-danger-subtle"> 
-
+  <nav class="navbar navbar-expand-lg bg-secondary-subtle sticky-top">
+      <div class="container">
+        <a class="navbar-brand fw-bold">ARCANON COLLECTION</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0 text-dark">
+            <li class="nav-item mb-2 mb-lg-0">
+              <a
+                class="nav-link btn btn-outline-light d-inline-block text-start ms-lg-2 px-3"
+                href="#Home"
+                >Home</a
+              >
+            </li>
+            <li class="nav-item mb-2 mb-lg-0">
+              <a
+                class="nav-link btn btn-outline-light d-inline-block text-start ms-lg-2 px-3"
+                href="#Diecast"
+                >Diecast</a
+              >
+            </li>
+            <li class="nav-item mb-2 mb-lg-0">
+              <a
+                class="nav-link btn btn-outline-light d-inline-block text-start ms-lg-2 px-3"
+                href="#gallery"
+                >Gallery</a
+              >
+            </li>
+            <li class="nav-item mb-2 mb-lg-0">
+              <a
+                class="nav-link btn btn-outline-light d-inline-block text-start ms-lg-2 px-3"
+                href="#schedule"
+                >Schedule</a
+              >
+            </li>
+            <li class="nav-item mb-2 mb-lg-0">
+              <a
+                class="nav-link btn btn-outline-light d-inline-block text-start ms-lg-2 px-3"
+                href="#Profile"
+                >Profile</a
+              >
+            </li>
+            <li class="nav-item mb-2 mb-lg-0">
+              <a
+                class="nav-link btn btn-outline-light d-inline-block text-start ms-lg-2 px-3"
+                href="login.php"
+                >Login</a
+              >
+            </li>
+            <li class="nav-item mb-2 mb-lg-0 ms-lg-2">
+              <button id="darkBtn" class="btn btn-dark" title="Dark Mode">
+                <i class="bi bi-moon-stars-fill"></i>
+              </button>
+              <button id="lightBtn" class="btn btn-danger" title="Light Mode">
+                <i class="bi bi-brightness-high-fill"></i>
+              </button>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    
    <div class="container mt-5 pt-5">
      <div class="row">
        <div class="col-12 col-sm-8 col-md-6 m-auto">
