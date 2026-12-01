@@ -29,7 +29,7 @@
                <p>ARCANON COLLECTION</p>
                <hr />
              </div>
-             <form action="" method="post" id="loginForm">
+             <form action="" method="post" id="login">
                <input
                  type="text"
                  name="user"
