@@ -1,3 +1,6 @@
+<?php
+include "koneksi.php"; // Include koneksi.php untuk menghubungkan ke database
+?>
 <!doctype html>
 <html lang="en">
   <head>
