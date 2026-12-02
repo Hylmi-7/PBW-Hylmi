@@ -1,6 +1,3 @@
-<?php
-include "koneksi.php"; // Include koneksi.php untuk menghubungkan ke database
-?>
 <!doctype html>
 <html lang="en">
   <head>
@@ -91,6 +88,9 @@ include "koneksi.php"; // Include koneksi.php untuk menghubungkan ke database
         </div>
       </div>
     </nav>
+    <?php
+include "koneksi.php"; // Include koneksi.php untuk menghubungkan ke database
+?>
 
    <div class="container mt-5 pt-5">
      <div class="row">
@@ -126,7 +126,7 @@ include "koneksi.php"; // Include koneksi.php untuk menghubungkan ke database
          </div>
        </div>
     </div>
-
+    
     <?php
     //set variable username dan password dummy
     $username = "admin";
